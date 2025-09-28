@@ -1,2 +1,3 @@
 # lab4
  A responsive web application for student registration, featuring dynamic profile cards and a synchronized summary table.
+Student Registration & Profile Generator, an assignment focused on interactive web forms and dynamic DOM manipulation using HTML, CSS, and vanilla JavaScript. The core functionality includes a responsive registration form with robust client-side validation for required fields and email format. Upon successful submission, the script dynamically generates a Profile Card and adds a new row to a Summary Table. A critical feature is the synchronization of the data, as a "Remove" button is implemented to delete the student's entry from both the profile cards section and the summary table simultaneously
